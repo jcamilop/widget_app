@@ -1,0 +1,33 @@
+
+import 'package:flutter/material.dart';
+
+
+class MenuItem {
+  final String title;
+  final String subtittle;
+  final String link;
+  final IconData icon;
+
+  MenuItem({
+    required this.title, 
+    required this.subtittle, 
+    required this.link, 
+    required this.icon
+    });
+}
+
+List<MenuItem> appMenuItems = [
+  MenuItem(
+    title: 'botones', 
+    subtittle: 'varios botones', 
+    link: '/bonotes', 
+    icon: Icons.smart_button_outlined
+    ),
+
+    MenuItem(
+      title: 'targetas', 
+      subtittle: 'un contenedor estilizado', 
+      link: '/tarjetas', 
+      icon: Icons.credit_card
+      )
+];
