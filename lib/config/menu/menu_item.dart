@@ -18,14 +18,14 @@ class MenuItem {
 
 List<MenuItem> appMenuItems = [
   MenuItem(
-    title: 'botones', 
+    title: 'Botones', 
     subtittle: 'varios botones', 
     link: '/bonotes', 
     icon: Icons.smart_button_outlined
     ),
 
     MenuItem(
-      title: 'targetas', 
+      title: 'Targetas', 
       subtittle: 'un contenedor estilizado', 
       link: '/tarjetas', 
       icon: Icons.credit_card
