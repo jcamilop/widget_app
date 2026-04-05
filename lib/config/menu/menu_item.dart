@@ -29,5 +29,12 @@ List<MenuItem> appMenuItems = [
       subtittle: 'un contenedor estilizado', 
       link: '/tarjetas', 
       icon: Icons.credit_card
+      ),
+
+    MenuItem(
+      title: 'Datos', 
+      subtittle: 'todos sobre Datos', 
+      link: '/Data', 
+      icon: Icons.data_object_outlined
       )
 ];
