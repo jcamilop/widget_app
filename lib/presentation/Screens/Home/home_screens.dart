@@ -2,6 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:widget_app/config/menu/menu_item.dart';
+import 'package:widget_app/presentation/Screens/buttons/buttons_screens.dart';
 
 class HomeScreens extends StatelessWidget {
   const HomeScreens({super.key});
@@ -55,7 +56,11 @@ class _CustomListTittle extends StatelessWidget {
       leading: Icon(menuItem.icon, color:colors.primary ,),
       trailing: Icon(Icons.arrow_forward_ios_rounded, color: colors.primary,),
       onTap: () {
-        
+        Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      builder: (context) => const ButtonsScreens(),
+    ),
+  );
       },
     );
   }
