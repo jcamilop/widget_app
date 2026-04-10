@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
 class ButtonsScreens extends StatelessWidget {
+
+    static const name = 'Buttons_Screens';
+
   const ButtonsScreens({super.key});
 
   @override

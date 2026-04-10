@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 
 class DateScreens extends StatelessWidget {
+
+    static const name = 'Date_Screens';
+
+
   const DateScreens({super.key});
 
   @override

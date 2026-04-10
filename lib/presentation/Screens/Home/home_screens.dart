@@ -6,8 +6,12 @@ import 'package:widget_app/config/menu/menu_item.dart';
 
 
 class HomeScreens extends StatelessWidget {
+
+  static const name = 'Home_Screens';
+
   const HomeScreens({super.key});
 
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(

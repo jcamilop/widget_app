@@ -7,18 +7,22 @@ final appRouter = GoRouter(
   routes: [
     GoRoute(
       path: '/',
+      name: HomeScreens.name,
       builder: (context, state) => HomeScreens(),
     ),
     GoRoute(
       path: '/buttons',
+      name: ButtonsScreens.name,
       builder: (context, state) => ButtonsScreens(),
     ),
     GoRoute(
       path: '/cards',
+      name: CardsScreens.name,
       builder: (context, state) => CardsScreens(),
     ),
     GoRoute(
       path: '/data',
+      name: DateScreens.name,
       builder: (context, state) => DateScreens(),
     ),
   ],

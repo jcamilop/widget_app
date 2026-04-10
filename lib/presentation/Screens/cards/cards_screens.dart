@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
 class CardsScreens extends StatelessWidget {
+
+    static const name = 'Cards_Screens';
+
   const CardsScreens({super.key});
 
   @override
