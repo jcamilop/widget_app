@@ -20,21 +20,21 @@ List<MenuItem> appMenuItems = [
   MenuItem(
     title: 'Botones', 
     subtittle: 'varios botones', 
-    link: '/bonotes', 
+    link: '/buttons', 
     icon: Icons.smart_button_outlined
     ),
 
     MenuItem(
       title: 'Targetas', 
       subtittle: 'un contenedor estilizado', 
-      link: '/tarjetas', 
+      link: '/cards', 
       icon: Icons.credit_card
       ),
 
     MenuItem(
       title: 'Datos', 
       subtittle: 'todos sobre Datos', 
-      link: '/Data', 
+      link: '/data', 
       icon: Icons.data_object_outlined
       )
 ];
