@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 class ButtonsScreens extends StatelessWidget {
 
@@ -11,7 +12,48 @@ class ButtonsScreens extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text('buttons screens')),
-        body: Placeholder(),
+        body: _ButtonsView(),
+        floatingActionButton: FloatingActionButton(
+          onPressed: (){
+            context.pop();
+          },
+          child: Icon(Icons.arrow_back_ios_new_rounded),),
       );
 }
+}
+
+class _ButtonsView extends StatelessWidget {
+  const _ButtonsView(
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      width: double.infinity,
+      child:Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 20),
+        child: Wrap(
+          crossAxisAlignment: WrapCrossAlignment.center,
+          alignment: WrapAlignment.center,
+          spacing: 10,
+          children: [
+            ElevatedButton(
+              onPressed: (){}, 
+              child: Text('elevated')),
+        
+            FilledButton(
+              onPressed: (){}, 
+              child: Icon(Icons.add_home_work_outlined)),
+
+            OutlinedButton(
+              onPressed: (){}, 
+              child: Icon(Icons.search)),
+              
+            TextButton.icon(onPressed: (){},
+            icon: Icon(Icons.alternate_email_outlined), 
+            label: Text('textbuttons'))
+          ],
+        ),
+      ));
+  }
 }
