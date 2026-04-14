@@ -28,6 +28,8 @@ class _ButtonsView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    
+    final colors = Theme.of(context).colorScheme;
     return SizedBox(
       width: double.infinity,
       child:Padding(
@@ -46,6 +48,9 @@ class _ButtonsView extends StatelessWidget {
               child: Icon(Icons.add_home_work_outlined)),
 
             OutlinedButton(
+              style: ButtonStyle(
+                backgroundColor: WidgetStatePropertyAll(colors.tertiary)
+              ),
               onPressed: (){}, 
               child: Icon(Icons.search)),
               
