@@ -30,6 +30,7 @@ class _ButtonsView extends StatelessWidget {
   Widget build(BuildContext context) {
     
     final colors = Theme.of(context).colorScheme;
+    
     return SizedBox(
       width: double.infinity,
       child:Padding(
@@ -56,9 +57,41 @@ class _ButtonsView extends StatelessWidget {
               
             TextButton.icon(onPressed: (){},
             icon: Icon(Icons.alternate_email_outlined), 
-            label: Text('textbuttons'))
+            label: Text('textbuttons')),
+
+            FilledButton.tonal(
+              onPressed: (){}, 
+              child: Text('button tonal')),
+
+            CustomButtons()
           ],
         ),
-      ));
+      )
+    );
+  }
+}
+
+
+class CustomButtons extends StatelessWidget {
+  const CustomButtons({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+
+    final colors = Theme.of(context).colorScheme;
+
+    return ClipRRect(
+      borderRadius: BorderRadiusGeometry.circular(20),
+      child: Material(
+        color: colors.secondary,
+        child: InkWell(
+          onTap: () {},
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 10,vertical: 10),
+            child: Text('buttonpropio'),
+          ),
+        ),
+      ),
+    );
   }
 }
