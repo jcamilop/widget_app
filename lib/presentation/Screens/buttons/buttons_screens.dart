@@ -81,9 +81,9 @@ class CustomButtons extends StatelessWidget {
     final colors = Theme.of(context).colorScheme;
 
     return ClipRRect(
-      borderRadius: BorderRadiusGeometry.circular(20),
+      borderRadius: BorderRadiusGeometry.circular(5),
       child: Material(
-        color: colors.secondary,
+        color: colors.primary,
         child: InkWell(
           onTap: () {},
           child: Padding(

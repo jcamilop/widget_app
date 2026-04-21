@@ -36,5 +36,11 @@ List<MenuItem> appMenuItems = [
       subtittle: 'todos sobre Datos', 
       link: '/data', 
       icon: Icons.data_object_outlined
+      ),
+    MenuItem(
+      title: 'Datos', 
+      subtittle: 'todos sobre Datos', 
+      link: '/data', 
+      icon: Icons.data_object_outlined
       )
 ];
