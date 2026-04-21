@@ -21,9 +21,9 @@ final appRouter = GoRouter(
       builder: (context, state) => CardsScreens(),
     ),
     GoRoute(
-      path: '/data',
-      name: DateScreens.name,
-      builder: (context, state) => DateScreens(),
+      path: '/progress',
+      name: ProgressScreen.name,
+      builder: (context, state) => ProgressScreen(),
     ),
   ],
 );

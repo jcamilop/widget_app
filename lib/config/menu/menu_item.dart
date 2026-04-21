@@ -38,9 +38,9 @@ List<MenuItem> appMenuItems = [
       icon: Icons.data_object_outlined
       ),
     MenuItem(
-      title: 'Datos', 
-      subtittle: 'todos sobre Datos', 
-      link: '/data', 
-      icon: Icons.data_object_outlined
+      title: 'progressIndicators', 
+      subtittle: 'generales y controlados', 
+      link: '/progress', 
+      icon: Icons.refresh_rounded
       )
 ];
