@@ -1,16 +1,18 @@
 import 'package:flutter/material.dart';
 
+
 class SnackbarScreen extends StatelessWidget {
 
   static const name = 'Snackbar Screen';
   
    SnackbarScreen({super.key});
-
+   
   final snackBar = SnackBar(
-    content: Text('esto es un snackbars nos puede ayudar a mostrar informacion y dialogos de manera controlada'),
-    action: SnackBarAction(label: 'ok!', onPressed:(){}),
-    duration: Duration(seconds: 5),
+    content: Text('hola mundo'),
+    duration: Duration(seconds: 2),
+    action: SnackBarAction(label: 'ok!', onPressed: (){}),
   );
+  
   
 
   @override
@@ -23,9 +25,15 @@ class SnackbarScreen extends StatelessWidget {
       floatingActionButton: FloatingActionButton.extended(
         label: Text('mostrar dialogo'),
         icon: Icon(Icons.visibility_rounded),
-        onPressed:(){
-          ScaffoldMessenger.of(context).showSnackBar(snackBar);
-        }
+        onPressed: () {
+
+        final scaffoldMessenger = ScaffoldMessenger.of(context);
+  scaffoldMessenger.clearSnackBars(); // 👈 limpia los anteriores
+  scaffoldMessenger.showSnackBar(snackBar);
+
+},
+  
+        
           
       ),
           
