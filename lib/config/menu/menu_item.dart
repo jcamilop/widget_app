@@ -42,5 +42,11 @@ List<MenuItem> appMenuItems = [
       subtittle: 'generales y controlados', 
       link: '/progress', 
       icon: Icons.refresh_rounded
+      ),
+    MenuItem(
+      title: 'snackbars y dialogos', 
+      subtittle: 'indicadores en patalla', 
+      link: '/snackbars', 
+      icon: Icons.info_outline
       )
 ];
