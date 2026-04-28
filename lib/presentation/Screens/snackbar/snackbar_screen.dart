@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 
 class SnackbarScreen extends StatelessWidget {
@@ -13,13 +14,42 @@ class SnackbarScreen extends StatelessWidget {
     action: SnackBarAction(label: 'ok!', onPressed: (){}),
   );
   
-  
+  void opendialog(BuildContext context){
+    showDialog(context: context, 
+    barrierDismissible: false,
+    builder: (context) => AlertDialog(
+      title: Text('dialogo personalizado'),
+      content: Text('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'),
+      actions: [
+        TextButton(onPressed: ()=> context.pop(), child: Text('cancelar')),
+        FilledButton(onPressed: ()=>context.pop(), child: Text('Aceptar'))
+      ],
+    ),);
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         title: Text('Snackbars'),
+      ),
+      body: Center(
+       child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          FilledButton(
+            onPressed: (){
+              showAboutDialog(context: context,
+              children: [Text('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.')]
+              );
+            }, 
+            child: Text('dialogo de flutter')),
+        
+          FilledButton(
+            onPressed:()=>opendialog(context), 
+            child: Text('dialogo perosnalizado'))
+        ],
+       ),
       ),
 
       floatingActionButton: FloatingActionButton.extended(
