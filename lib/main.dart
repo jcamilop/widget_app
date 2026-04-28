@@ -12,6 +12,7 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
+      title: 'flutter app',
       routerConfig: appRouter,
       debugShowCheckedModeBanner:false,
       theme:AppTheme(selectedColors: 0).getTheme(),
