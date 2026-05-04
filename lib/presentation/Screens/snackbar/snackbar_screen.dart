@@ -39,7 +39,9 @@ class SnackbarScreen extends StatelessWidget {
         children: [
           FilledButton(
             onPressed: (){
-              showAboutDialog(context: context,
+              showAboutDialog(
+              context: context,
+              barrierDismissible: false,
               children: [Text('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.')]
               );
             }, 
