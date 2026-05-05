@@ -48,5 +48,11 @@ List<MenuItem> appMenuItems = [
       subtittle: 'indicadores en patalla', 
       link: '/snackbars', 
       icon: Icons.info_outline
+      ),
+    MenuItem(
+      title: 'animated', 
+      subtittle: 'animaciones con click', 
+      link: '/animated', 
+      icon: Icons.animation
       )
 ];
