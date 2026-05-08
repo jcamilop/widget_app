@@ -54,5 +54,11 @@ List<MenuItem> appMenuItems = [
       subtittle: 'animaciones con click', 
       link: '/animated', 
       icon: Icons.animation
+      ),
+    MenuItem(
+      title: 'controls', 
+      subtittle: 'controles de app', 
+      link: '/uicontrols', 
+      icon: Icons.control_point_duplicate
       )
 ];
