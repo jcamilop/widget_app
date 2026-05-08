@@ -1,3 +1,4 @@
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class UiControlsScreen extends StatelessWidget {
@@ -33,6 +34,9 @@ class _UiControlsViewState extends State<UiControlsView> {
 
   bool isDeveloper = true;
   Eat selectedEat = Eat.chicken;
+  bool desayuno = false;
+  bool almuerzo = false;
+  bool cena = false;
 
   @override
   Widget build(BuildContext context) {
@@ -46,7 +50,13 @@ class _UiControlsViewState extends State<UiControlsView> {
             isDeveloper = !isDeveloper;
           }),
           ),
-          RadioGroup(
+
+          ExpansionTile(
+            title: Text('menus disponibles'),
+            subtitle: Text('$selectedEat'),
+            children: [
+              
+            RadioGroup(
             groupValue: selectedEat,
             onChanged: (value) => setState(() {
               selectedEat = value!;
@@ -69,6 +79,27 @@ class _UiControlsViewState extends State<UiControlsView> {
 
               ],
             ))
+            ],
+            ),
+
+          CheckboxListTile(
+            title: Text('quieres desayuno'),
+            value: desayuno, 
+            onChanged: (value) =>  setState(() {
+              desayuno = !desayuno;
+            })),
+          CheckboxListTile(
+            title: Text('quieres almuerzo'),
+            value: almuerzo, 
+            onChanged: (value) =>  setState(() {
+              almuerzo = !almuerzo;
+            })),
+          CheckboxListTile(
+            title: Text('quieres cena'),
+            value: cena, 
+            onChanged: (value) =>  setState(() {
+              cena = !cena;
+            }))
       ],
     );
   }
