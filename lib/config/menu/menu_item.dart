@@ -60,5 +60,17 @@ List<MenuItem> appMenuItems = [
       subtittle: 'controles de app', 
       link: '/uicontrols', 
       icon: Icons.control_point_duplicate
-      )
+      ),
+    MenuItem(
+      title: 'tutorial', 
+      subtittle: 'tutorial de la app', 
+      link: '/apptutorial', 
+      icon: Icons.video_collection
+      ),
+    MenuItem(
+      title: 'scroll infinito', 
+      subtittle: 'aprender mas sobre scroll', 
+      link: '/infintescroll', 
+      icon: Icons.downhill_skiing_outlined
+      ),
 ];

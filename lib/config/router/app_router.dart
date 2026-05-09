@@ -40,5 +40,15 @@ final appRouter = GoRouter(
       name: UiControlsScreen.name,
       builder: (context, state) => UiControlsScreen(),
     ),
+    GoRoute(
+      path: '/apptutorial',
+      name: AppTutorial.name,
+      builder: (context, state) => AppTutorial(),
+    ),
+    GoRoute(
+      path: '/infinitescroll',
+      name: InfiniteScrollScreen.name,
+      builder: (context, state) => InfiniteScrollScreen(),
+    ),
   ],
 );

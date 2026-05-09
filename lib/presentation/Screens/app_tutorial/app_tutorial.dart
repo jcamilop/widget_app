@@ -1,5 +1,19 @@
 import 'package:flutter/material.dart';
 
+class SlideInfo {
+  final String title;
+  final String caption;
+  final String imageUrl;
+
+  SlideInfo(this.title,this.caption, this.imageUrl);
+}
+
+final slide =<SlideInfo> [
+  SlideInfo('buscar comida', 'Ut consectetur exercitation proident velit aute esse minim officia.', 'assets/image/1.png'),
+  SlideInfo('trae comida', 'Anim consequat nisi nisi laboris reprehenderit commodo do consectetur deserunt eu sint nisi aute.', 'assets/image/2.png'),
+  SlideInfo('dicfruta la comida', 'Ad reprehenderit sint incididunt labore velit labore exercitation pariatur enim nisi et consequat esse cupidatat.', 'assets/image/3.png'),
+];
+
 class AppTutorial extends StatelessWidget {
 
   static const name = 'App Tutorial Screen';
@@ -8,6 +22,44 @@ class AppTutorial extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Scaffold(
+      body: PageView(
+        physics: BouncingScrollPhysics(),
+        children: 
+          slide.map(
+            (slidedata) => _Slide(
+              title: slidedata.title, 
+              caption: slidedata.caption, 
+              imageUrl: slidedata.imageUrl,
+              )
+          ).toList()
+      ),
+    );
+  }
+}
+
+class _Slide extends StatelessWidget {
+
+  final String title;
+  final String caption;
+  final String imageUrl;
+
+  const _Slide({
+    required this.title, 
+    required this.caption, 
+    required this.imageUrl});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: EdgeInsetsGeometry.symmetric(horizontal: 30),
+      child: Center(
+        child: Column(
+          children: [
+            Image(image:AssetImage(imageUrl))
+          ],
+        ),
+      ),
+      );
   }
 }
