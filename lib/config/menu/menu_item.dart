@@ -70,7 +70,7 @@ List<MenuItem> appMenuItems = [
     MenuItem(
       title: 'scroll infinito', 
       subtittle: 'aprender mas sobre scroll', 
-      link: '/infintescroll', 
+      link: '/infinitescroll', 
       icon: Icons.downhill_skiing_outlined
       ),
 ];
